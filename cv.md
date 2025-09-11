@@ -2,9 +2,9 @@
 
 ##### Contacts:
 
-:bookmark: Telegram: **[@ivan_batchev](https://t.me/ivan_batchev)**
-:email: Email: **batchev.ivan@yandex.ru**
-Discord: @ivanbatchev
+- _Telegram_: **[@ivan_batchev](https://t.me/ivan_batchev)**
+- _Email_: **batchev.ivan@yandex.ru**
+- _Discord_: @ivanbatchev
 
 [![github](https://badgen.net/badge/icon/GitHub?icon=github&label)](https://github.com/ivanbatchev)
 
@@ -73,11 +73,14 @@ function alphabetPosition(text) {
 - **Insenix Digital (Frontend Engineer)**
   _2022 may - 2023 october_
   Responsibilities:
+
   - Development and implementation of frontend architecture for a Portuguese language learning application using Next JS.
   - Integration of external APIs and services to provide additional learning resources, such as pronunciation audio guides and tools for memorizing words.
   - Development of localization and internationalization functions to support multiple languages, enabling users from different regions to effectively structure their learning process.
   - Implementation of feature-sliced architecture.
+
   ***
+
 - **FL Office (Frontend Developer)**
   _2018 april - 2022 march_
   Responsibilities:
